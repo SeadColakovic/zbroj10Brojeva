@@ -1,0 +1,14 @@
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\bin\Debug\net8.0\pripremaZaIspiitznanja.exe
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\bin\Debug\net8.0\pripremaZaIspiitznanja.deps.json
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\bin\Debug\net8.0\pripremaZaIspiitznanja.runtimeconfig.json
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\bin\Debug\net8.0\pripremaZaIspiitznanja.dll
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\bin\Debug\net8.0\pripremaZaIspiitznanja.pdb
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\obj\Debug\net8.0\pripremaZaIspiitznanja.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\obj\Debug\net8.0\pripremaZaIspiitznanja.AssemblyInfoInputs.cache
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\obj\Debug\net8.0\pripremaZaIspiitznanja.AssemblyInfo.cs
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\obj\Debug\net8.0\pripremaZaIspiitznanja.csproj.CoreCompileInputs.cache
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\obj\Debug\net8.0\pripremaZaIspiitznanja.dll
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\obj\Debug\net8.0\refint\pripremaZaIspiitznanja.dll
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\obj\Debug\net8.0\pripremaZaIspiitznanja.pdb
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\obj\Debug\net8.0\pripremaZaIspiitznanja.genruntimeconfig.cache
+C:\Users\Ucenik\source\repos\pripremaZaIspiitznanja\pripremaZaIspiitznanja\obj\Debug\net8.0\ref\pripremaZaIspiitznanja.dll
